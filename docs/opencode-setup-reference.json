@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "_note": "Sanitized reference only. No credentials are stored here. Set HUNTER_API_KEY in the project .env file and replace <PROJECT_DIR> with the absolute path to your clone.",
+  "plugins": [
+    "@mohak34/opencode-notifier",
+    "@plannotator/opencode",
+    "@tarquinen/opencode-dcp",
+    "context-mode",
+    {
+      "package": "opencode-pty/v2",
+      "options": {
+        "autostart": false
+      }
+    },
+    "@omniroute/opencode-plugin-v2",
+    "@firecrawl/opencode",
+    "opencode-supermemory"
+  ],
+  "mcp": {
+    "hunter-research": {
+      "type": "local",
+      "command": [
+        "uv",
+        "--directory",
+        "<PROJECT_DIR>/mcp/hunter_mcp",
+        "run",
+        "server.py"
+      ],
+      "enabled": true
+    }
+  }
+}

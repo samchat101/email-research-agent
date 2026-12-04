@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "hunter-research": {
+      "type": "local",
+      "command": [
+        "uv",
+        "--directory",
+        "mcp/hunter_mcp",
+        "run",
+        "server.py"
+      ],
+      "enabled": true
+    }
+  }
+}
